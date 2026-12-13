@@ -9,10 +9,10 @@ Ce guide suit deux situations :
 
 | Situation | Guide |
 |---|---|
-| Le projet n'a encore aucun système i18n | [01 — Projet sans i18n](01-projet-sans-i18n.md) |
-| Le projet utilise déjà `$t()` / `t()` | [02 — Projet déjà internationalisé](02-projet-deja-internationalise.md) |
-| Branche git, sauvegardes, retour arrière | [03 — Git et rollback](03-git-et-rollback.md) |
-| Messages d'erreur fréquents | [04 — Dépannage](04-depannage.md) |
+| Le projet n'a encore aucun système i18n | [01 — Projet sans i18n](01-projet-sans-i18n) |
+| Le projet utilise déjà `$t()` / `t()` | [02 — Projet déjà internationalisé](02-projet-deja-internationalise) |
+| Branche git, sauvegardes, retour arrière | [03 — Git et rollback](03-git-et-rollback) |
+| Messages d'erreur fréquents | [04 — Dépannage](04-depannage) |
 
 ## Prérequis
 
@@ -91,18 +91,3 @@ servent nulle part.
 Les mêmes cas d'usage existent en CLI (`localize`) et en MCP (`localize-mcp`), avec les
 sorties `--json` enveloppées (`schema_version: 1`). Voir `docs/18-MCP.md` et
 `skills/localize-studio/SKILL.md` du dépôt.
-
-## Publier ce guide sur le wiki GitHub
-
-Le wiki du dépôt existe déjà (fonction activée). GitHub ne crée le dépôt git du wiki
-qu'après la **première page** : ouvrir `https://github.com/STIFLEUR390/localize-studio/wiki`
-et enregistrer une page `Home` (contenu libre), puis :
-
-```bash
-git clone https://github.com/STIFLEUR390/localize-studio.wiki.git
-cp docs/guide/*.md localize-studio.wiki/ && cp -r docs/guide/images localize-studio.wiki/
-cd localize-studio.wiki && git add -A && git commit -m "docs: guide d'utilisation" && git push
-```
-
-Le fichier `Home.md` peut alors reprendre le contenu de ce `README.md`, et les autres
-pages deviennent des liens wiki.
